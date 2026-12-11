@@ -41449,16 +41449,16 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:bluenostrum/plugin-captainhook.git",
-                    "reference": "30c04c6f7025fe173b4aefe1a52943ed9ac41124"
+                    "reference": "396719a7bb77c38e44f434b2c0687b44e40cb189"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/bluenostrum/plugin-captainhook/zipball/30c04c6f7025fe173b4aefe1a52943ed9ac41124",
-                    "reference": "30c04c6f7025fe173b4aefe1a52943ed9ac41124",
+                    "url": "https://api.github.com/repos/bluenostrum/plugin-captainhook/zipball/396719a7bb77c38e44f434b2c0687b44e40cb189",
+                    "reference": "396719a7bb77c38e44f434b2c0687b44e40cb189",
                     "shasum": ""
                 },
                 "require": {
-                    "bluenostrum/plugin-composer": "^1.2.0",
+                    "bluenostrum/plugin-composer": "^1.2.1",
                     "captainhook/captainhook-phar": "^5.29.2",
                     "captainhook/plugin-composer": "^5.3.3",
                     "composer-plugin-api": "^2.6",
@@ -41467,13 +41467,13 @@
                     "ramsey/conventional-commits": "^1.7"
                 },
                 "require-dev": {
-                    "bluenostrum/plugin-dependency-analyser": "^2.3.0",
-                    "bluenostrum/plugin-infection": "^2.1.0",
-                    "bluenostrum/plugin-phpcs": "^2.2.0",
-                    "bluenostrum/plugin-phpstan": "^2.6.0",
-                    "bluenostrum/plugin-phpunit": "^1.3.0",
-                    "bluenostrum/plugin-psalm": "^1.3.0",
-                    "bluenostrum/plugin-rector": "^2.3.1",
+                    "bluenostrum/plugin-dependency-analyser": "^2.3.1",
+                    "bluenostrum/plugin-infection": "^2.1.1",
+                    "bluenostrum/plugin-phpcs": "^2.2.1",
+                    "bluenostrum/plugin-phpstan": "^2.6.1",
+                    "bluenostrum/plugin-phpunit": "^1.3.1",
+                    "bluenostrum/plugin-psalm": "^1.3.1",
+                    "bluenostrum/plugin-rector": "^2.3.2",
                     "composer/composer": "^2.11.4",
                     "composer/xdebug-handler": "^3.1.0",
                     "php-parallel-lint/php-parallel-lint": "^1.4",
@@ -41484,7 +41484,7 @@
                 "suggest": {
                     "ext-pcntl": "Lets verify stop its commands, and what they started, on Ctrl-C"
                 },
-                "time": "2026-12-11T15:15:24+00:00",
+                "time": "2026-12-11T15:26:22+00:00",
                 "default-branch": true,
                 "type": "composer-plugin",
                 "extra": {
@@ -41552,7 +41552,7 @@
                 ],
                 "description": "Shared git hooks and the check, ci, pre-commit and pre-push pipelines for bluenostrum repositories, as Composer commands",
                 "support": {
-                    "source": "https://github.com/bluenostrum/plugin-captainhook/tree/2.4.1",
+                    "source": "https://github.com/bluenostrum/plugin-captainhook/tree/main",
                     "issues": "https://github.com/bluenostrum/plugin-captainhook/issues"
                 }
             }
@@ -41829,30 +41829,30 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:bluenostrum/plugin-composer.git",
-                    "reference": "34fa1fc13e58d477a286302a2c516eb3f7db566c"
+                    "reference": "8e0df97e888248c30bfaec78eb4554efc509a235"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/bluenostrum/plugin-composer/zipball/34fa1fc13e58d477a286302a2c516eb3f7db566c",
-                    "reference": "34fa1fc13e58d477a286302a2c516eb3f7db566c",
+                    "url": "https://api.github.com/repos/bluenostrum/plugin-composer/zipball/8e0df97e888248c30bfaec78eb4554efc509a235",
+                    "reference": "8e0df97e888248c30bfaec78eb4554efc509a235",
                     "shasum": ""
                 },
                 "require": {
                     "php": "^8.6"
                 },
                 "require-dev": {
-                    "bluenostrum/plugin-captainhook": "^2.4.0",
-                    "bluenostrum/plugin-dependency-analyser": "^2.3.0",
-                    "bluenostrum/plugin-infection": "^2.1.0",
-                    "bluenostrum/plugin-phpcs": "^2.2.0",
-                    "bluenostrum/plugin-phpstan": "^2.6.0",
-                    "bluenostrum/plugin-phpunit": "^1.3.0",
-                    "bluenostrum/plugin-psalm": "^1.3.0",
-                    "bluenostrum/plugin-rector": "^2.3.1",
+                    "bluenostrum/plugin-captainhook": "^2.4.1",
+                    "bluenostrum/plugin-dependency-analyser": "^2.3.1",
+                    "bluenostrum/plugin-infection": "^2.1.1",
+                    "bluenostrum/plugin-phpcs": "^2.2.1",
+                    "bluenostrum/plugin-phpstan": "^2.6.1",
+                    "bluenostrum/plugin-phpunit": "^1.3.1",
+                    "bluenostrum/plugin-psalm": "^1.3.1",
+                    "bluenostrum/plugin-rector": "^2.3.2",
                     "php-parallel-lint/php-parallel-lint": "^1.4",
                     "roave/security-advisories": "dev-latest"
                 },
-                "time": "2026-12-11T15:15:18+00:00",
+                "time": "2026-12-11T15:26:29+00:00",
                 "default-branch": true,
                 "type": "library",
                 "extra": {
@@ -41885,7 +41885,7 @@
                 ],
                 "description": "What every bluenostrum tool plugin shares: the project's composer.json and installed packages, the settings problems, and the paths every tool leaves alone",
                 "support": {
-                    "source": "https://github.com/bluenostrum/plugin-composer/tree/1.2.1",
+                    "source": "https://github.com/bluenostrum/plugin-composer/tree/main",
                     "issues": "https://github.com/bluenostrum/plugin-composer/issues"
                 }
             }
@@ -43007,35 +43007,35 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:bluenostrum/plugin-dependency-analyser.git",
-                    "reference": "b384a0549ab56394d6b1acc759f150d5d2b63b4c"
+                    "reference": "5fa602804e5812969b8109f8fb90bd88a63e01be"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/bluenostrum/plugin-dependency-analyser/zipball/b384a0549ab56394d6b1acc759f150d5d2b63b4c",
-                    "reference": "b384a0549ab56394d6b1acc759f150d5d2b63b4c",
+                    "url": "https://api.github.com/repos/bluenostrum/plugin-dependency-analyser/zipball/5fa602804e5812969b8109f8fb90bd88a63e01be",
+                    "reference": "5fa602804e5812969b8109f8fb90bd88a63e01be",
                     "shasum": ""
                 },
                 "require": {
-                    "bluenostrum/plugin-composer": "^1.2.0",
+                    "bluenostrum/plugin-composer": "^1.2.1",
                     "composer-plugin-api": "^2.6",
                     "php": "^8.6",
                     "shipmonk/composer-dependency-analyser": "^1.8.4"
                 },
                 "require-dev": {
-                    "bluenostrum/plugin-captainhook": "^2.4.0",
-                    "bluenostrum/plugin-infection": "^2.1.0",
-                    "bluenostrum/plugin-phpcs": "^2.2.0",
-                    "bluenostrum/plugin-phpstan": "^2.6.0",
-                    "bluenostrum/plugin-phpunit": "^1.3.0",
-                    "bluenostrum/plugin-psalm": "^1.3.0",
-                    "bluenostrum/plugin-rector": "^2.3.1",
+                    "bluenostrum/plugin-captainhook": "^2.4.1",
+                    "bluenostrum/plugin-infection": "^2.1.1",
+                    "bluenostrum/plugin-phpcs": "^2.2.1",
+                    "bluenostrum/plugin-phpstan": "^2.6.1",
+                    "bluenostrum/plugin-phpunit": "^1.3.1",
+                    "bluenostrum/plugin-psalm": "^1.3.1",
+                    "bluenostrum/plugin-rector": "^2.3.2",
                     "composer/composer": "^2.11.4",
                     "php-parallel-lint/php-parallel-lint": "^1.4",
                     "roave/security-advisories": "dev-latest",
                     "symfony/console": "^8.2.1",
                     "symfony/process": "^8.2.1"
                 },
-                "time": "2026-12-11T15:15:23+00:00",
+                "time": "2026-12-11T15:26:32+00:00",
                 "default-branch": true,
                 "type": "composer-plugin",
                 "extra": {
@@ -43095,7 +43095,7 @@
                 ],
                 "description": "The bluenostrum dependency analysis standard, shipped as the configuration every repository runs composer-dependency-analyser with, and the composer deps command",
                 "support": {
-                    "source": "https://github.com/bluenostrum/plugin-dependency-analyser/tree/2.3.1",
+                    "source": "https://github.com/bluenostrum/plugin-dependency-analyser/tree/main",
                     "issues": "https://github.com/bluenostrum/plugin-dependency-analyser/issues"
                 }
             }
@@ -43867,35 +43867,35 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:bluenostrum/plugin-infection.git",
-                    "reference": "3fcb338f6330332134809e8345102f80aba71b26"
+                    "reference": "104f6157ffe761e0a2e977278542b17f33ea8db0"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/bluenostrum/plugin-infection/zipball/3fcb338f6330332134809e8345102f80aba71b26",
-                    "reference": "3fcb338f6330332134809e8345102f80aba71b26",
+                    "url": "https://api.github.com/repos/bluenostrum/plugin-infection/zipball/104f6157ffe761e0a2e977278542b17f33ea8db0",
+                    "reference": "104f6157ffe761e0a2e977278542b17f33ea8db0",
                     "shasum": ""
                 },
                 "require": {
-                    "bluenostrum/plugin-composer": "^1.2.0",
+                    "bluenostrum/plugin-composer": "^1.2.1",
                     "composer-plugin-api": "^2.6",
                     "infection/infection": "^0.35.10",
                     "php": "^8.6"
                 },
                 "require-dev": {
-                    "bluenostrum/plugin-captainhook": "^2.4.0",
-                    "bluenostrum/plugin-dependency-analyser": "^2.3.0",
-                    "bluenostrum/plugin-phpcs": "^2.2.0",
-                    "bluenostrum/plugin-phpstan": "^2.6.0",
-                    "bluenostrum/plugin-phpunit": "^1.3.0",
-                    "bluenostrum/plugin-psalm": "^1.3.0",
-                    "bluenostrum/plugin-rector": "^2.3.1",
+                    "bluenostrum/plugin-captainhook": "^2.4.1",
+                    "bluenostrum/plugin-dependency-analyser": "^2.3.1",
+                    "bluenostrum/plugin-phpcs": "^2.2.1",
+                    "bluenostrum/plugin-phpstan": "^2.6.1",
+                    "bluenostrum/plugin-phpunit": "^1.3.1",
+                    "bluenostrum/plugin-psalm": "^1.3.1",
+                    "bluenostrum/plugin-rector": "^2.3.2",
                     "composer/composer": "^2.11.4",
                     "php-parallel-lint/php-parallel-lint": "^1.4",
                     "roave/security-advisories": "dev-latest",
                     "symfony/console": "^8.2.1",
                     "symfony/process": "^8.2.1"
                 },
-                "time": "2026-12-11T15:15:24+00:00",
+                "time": "2026-12-11T15:26:35+00:00",
                 "default-branch": true,
                 "type": "composer-plugin",
                 "extra": {
@@ -43999,7 +43999,7 @@
                 ],
                 "description": "The bluenostrum Infection standard, shipped as the configuration every repository runs Infection with, and the composer infection command",
                 "support": {
-                    "source": "https://github.com/bluenostrum/plugin-infection/tree/2.1.1",
+                    "source": "https://github.com/bluenostrum/plugin-infection/tree/main",
                     "issues": "https://github.com/bluenostrum/plugin-infection/issues"
                 }
             }
@@ -47080,16 +47080,16 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:bluenostrum/plugin-phpcs.git",
-                    "reference": "afb32430e250084710942a9a1e3bcf26e891f566"
+                    "reference": "37751f6fe6688bc63daf6a997206af3d00e484d2"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/bluenostrum/plugin-phpcs/zipball/afb32430e250084710942a9a1e3bcf26e891f566",
-                    "reference": "afb32430e250084710942a9a1e3bcf26e891f566",
+                    "url": "https://api.github.com/repos/bluenostrum/plugin-phpcs/zipball/37751f6fe6688bc63daf6a997206af3d00e484d2",
+                    "reference": "37751f6fe6688bc63daf6a997206af3d00e484d2",
                     "shasum": ""
                 },
                 "require": {
-                    "bluenostrum/plugin-composer": "^1.2.0",
+                    "bluenostrum/plugin-composer": "^1.2.1",
                     "composer-plugin-api": "^2.6",
                     "doctrine/coding-standard": "^14.0",
                     "ext-dom": "*",
@@ -47098,20 +47098,20 @@
                     "squizlabs/php_codesniffer": "^4.0.4"
                 },
                 "require-dev": {
-                    "bluenostrum/plugin-captainhook": "^2.4.0",
-                    "bluenostrum/plugin-dependency-analyser": "^2.3.0",
-                    "bluenostrum/plugin-infection": "^2.1.0",
-                    "bluenostrum/plugin-phpstan": "^2.6.0",
-                    "bluenostrum/plugin-phpunit": "^1.3.0",
-                    "bluenostrum/plugin-psalm": "^1.3.0",
-                    "bluenostrum/plugin-rector": "^2.3.1",
+                    "bluenostrum/plugin-captainhook": "^2.4.1",
+                    "bluenostrum/plugin-dependency-analyser": "^2.3.1",
+                    "bluenostrum/plugin-infection": "^2.1.1",
+                    "bluenostrum/plugin-phpstan": "^2.6.1",
+                    "bluenostrum/plugin-phpunit": "^1.3.1",
+                    "bluenostrum/plugin-psalm": "^1.3.1",
+                    "bluenostrum/plugin-rector": "^2.3.2",
                     "composer/composer": "^2.11.4",
                     "php-parallel-lint/php-parallel-lint": "^1.4",
                     "roave/security-advisories": "dev-latest",
                     "symfony/console": "^8.2.1",
                     "webmozart/assert": "^2.6"
                 },
-                "time": "2026-12-11T15:15:28+00:00",
+                "time": "2026-12-11T15:26:38+00:00",
                 "default-branch": true,
                 "type": "composer-plugin",
                 "extra": {
@@ -47212,7 +47212,7 @@
                 ],
                 "description": "Custom PHP_CodeSniffer rules for bluenostrum architecture enforcement, with the composer phpcs command",
                 "support": {
-                    "source": "https://github.com/bluenostrum/plugin-phpcs/tree/2.2.1",
+                    "source": "https://github.com/bluenostrum/plugin-phpcs/tree/main",
                     "issues": "https://github.com/bluenostrum/plugin-phpcs/issues"
                 }
             }
@@ -53954,23 +53954,23 @@
                     "issues": "https://github.com/bluenostrum/plugin-phpstan/issues"
                 }
             },
-            "dev-main": {
+            "2.7.0": {
                 "name": "bluenostrum/plugin-phpstan",
-                "version": "dev-main",
-                "version_normalized": "dev-main",
+                "version": "2.7.0",
+                "version_normalized": "2.7.0.0",
                 "source": {
                     "type": "git",
                     "url": "git@github.com:bluenostrum/plugin-phpstan.git",
-                    "reference": "f006e84e3059845cb6fe6ae4a3cbb96118fc94f2"
+                    "reference": "5d036d2edfd716b93d7d8598ee73b4bdd9310103"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/bluenostrum/plugin-phpstan/zipball/f006e84e3059845cb6fe6ae4a3cbb96118fc94f2",
-                    "reference": "f006e84e3059845cb6fe6ae4a3cbb96118fc94f2",
+                    "url": "https://api.github.com/repos/bluenostrum/plugin-phpstan/zipball/5d036d2edfd716b93d7d8598ee73b4bdd9310103",
+                    "reference": "5d036d2edfd716b93d7d8598ee73b4bdd9310103",
                     "shasum": ""
                 },
                 "require": {
-                    "bluenostrum/plugin-composer": "^1.2.0",
+                    "bluenostrum/plugin-composer": "^1.2.1",
                     "composer-plugin-api": "^2.6",
                     "nette/neon": "^4.0.1",
                     "php": "^8.6",
@@ -53984,13 +53984,13 @@
                     "tomasvotruba/type-coverage": "^2.5.1"
                 },
                 "require-dev": {
-                    "bluenostrum/plugin-captainhook": "^2.4.0",
-                    "bluenostrum/plugin-dependency-analyser": "^2.3.0",
-                    "bluenostrum/plugin-infection": "^2.1.0",
-                    "bluenostrum/plugin-phpcs": "^2.2.0",
-                    "bluenostrum/plugin-phpunit": "^1.3.0",
-                    "bluenostrum/plugin-psalm": "^1.3.0",
-                    "bluenostrum/plugin-rector": "^2.3.1",
+                    "bluenostrum/plugin-captainhook": "^2.4.1",
+                    "bluenostrum/plugin-dependency-analyser": "^2.3.1",
+                    "bluenostrum/plugin-infection": "^2.1.1",
+                    "bluenostrum/plugin-phpcs": "^2.2.1",
+                    "bluenostrum/plugin-phpunit": "^1.3.1",
+                    "bluenostrum/plugin-psalm": "^1.3.1",
+                    "bluenostrum/plugin-rector": "^2.3.2",
                     "composer/composer": "^2.11.4",
                     "doctrine/orm": "^3.8.0",
                     "nikic/php-parser": "^5.10",
@@ -54001,7 +54001,157 @@
                     "symfony/console": "^8.2.1",
                     "webmozart/assert": "^2.6"
                 },
-                "time": "2026-12-11T15:15:32+00:00",
+                "time": "2026-12-11T15:35:31+00:00",
+                "type": "composer-plugin",
+                "extra": {
+                    "bluenostrum": {
+                        "captainhook": {
+                            "verify": [
+                                "composer phpstan"
+                            ]
+                        },
+                        "dependency-analyser": {
+                            "ignore": [
+                                {
+                                    "errors": [
+                                        "dev-dependency-in-prod"
+                                    ],
+                                    "packages": [
+                                        "nikic/php-parser"
+                                    ],
+                                    "reason": "The rules run inside PHPStan, whose package ships the parser; requiring it would install a second copy. It stays in require-dev for bin/generate-sensitive-parameters."
+                                },
+                                {
+                                    "errors": [
+                                        "dev-dependency-in-prod"
+                                    ],
+                                    "packages": [
+                                        "doctrine/orm",
+                                        "phpunit/phpunit",
+                                        "psr/clock",
+                                        "webmozart/assert"
+                                    ],
+                                    "reason": "The Doctrine mapping, PHPUnit, clock and Webmozart rules match those classes in the analysed code and name them only through ::class, which never autoloads them."
+                                }
+                            ]
+                        },
+                        "exclude": [
+                            {
+                                "paths": [
+                                    "tests/Rule/Fixture"
+                                ],
+                                "reason": "The code the rule tests analyse, never run: it names classes that do not exist, miscases names on purpose, and uses packages and extensions only to give the rules something to report."
+                            }
+                        ],
+                        "phpunit": {
+                            "ini": {
+                                "zend.assertions": "0"
+                            },
+                            "testsuites": {
+                                "rules": {
+                                    "directories": [
+                                        "tests"
+                                    ]
+                                }
+                            }
+                        },
+                        "plugin": {
+                            "settings": "phpstan",
+                            "verify": [
+                                "phpstan"
+                            ]
+                        }
+                    },
+                    "captainhook": {
+                        "config": "vendor/bluenostrum/plugin-captainhook/captainhook.json",
+                        "force-install": true
+                    },
+                    "class": "Bluenostrum\\PhpStan\\Composer\\Plugin",
+                    "phpstan": {
+                        "includes": [
+                            "extension.neon"
+                        ]
+                    }
+                },
+                "autoload": {
+                    "psr-4": {
+                        "Bluenostrum\\PhpStan\\": "src/"
+                    }
+                },
+                "autoload-dev": {
+                    "psr-4": {
+                        "Bluenostrum\\PhpStan\\Tests\\": "tests/"
+                    }
+                },
+                "scripts": {
+                    "phpstan": [
+                        "@putenv XDEBUG_MODE=off",
+                        "@php tests/Composer/run.php phpstan"
+                    ]
+                },
+                "license": [
+                    "proprietary"
+                ],
+                "authors": [
+                    {
+                        "name": "Antonio del Olmo",
+                        "email": "adelolmo@bluenostrum.com"
+                    }
+                ],
+                "description": "Custom PHPStan rules for bluenostrum architecture enforcement, with the composer phpstan command",
+                "support": {
+                    "source": "https://github.com/bluenostrum/plugin-phpstan/tree/2.7.0",
+                    "issues": "https://github.com/bluenostrum/plugin-phpstan/issues"
+                }
+            },
+            "dev-main": {
+                "name": "bluenostrum/plugin-phpstan",
+                "version": "dev-main",
+                "version_normalized": "dev-main",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "reference": "5d036d2edfd716b93d7d8598ee73b4bdd9310103"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/bluenostrum/plugin-phpstan/zipball/5d036d2edfd716b93d7d8598ee73b4bdd9310103",
+                    "reference": "5d036d2edfd716b93d7d8598ee73b4bdd9310103",
+                    "shasum": ""
+                },
+                "require": {
+                    "bluenostrum/plugin-composer": "^1.2.1",
+                    "composer-plugin-api": "^2.6",
+                    "nette/neon": "^4.0.1",
+                    "php": "^8.6",
+                    "phpstan/phpstan": "^2.3.7",
+                    "phpstan/phpstan-deprecation-rules": "^2.0.5",
+                    "phpstan/phpstan-doctrine": "^2.1.2",
+                    "phpstan/phpstan-phpunit": "^2.1.1",
+                    "phpstan/phpstan-strict-rules": "^2.1.1",
+                    "phpstan/phpstan-symfony": "^2.1.1",
+                    "phpstan/phpstan-webmozart-assert": "^2.0",
+                    "tomasvotruba/type-coverage": "^2.5.1"
+                },
+                "require-dev": {
+                    "bluenostrum/plugin-captainhook": "^2.4.1",
+                    "bluenostrum/plugin-dependency-analyser": "^2.3.1",
+                    "bluenostrum/plugin-infection": "^2.1.1",
+                    "bluenostrum/plugin-phpcs": "^2.2.1",
+                    "bluenostrum/plugin-phpunit": "^1.3.1",
+                    "bluenostrum/plugin-psalm": "^1.3.1",
+                    "bluenostrum/plugin-rector": "^2.3.2",
+                    "composer/composer": "^2.11.4",
+                    "doctrine/orm": "^3.8.0",
+                    "nikic/php-parser": "^5.10",
+                    "php-parallel-lint/php-parallel-lint": "^1.4",
+                    "phpunit/phpunit": "^13.5.2",
+                    "psr/clock": "^1.0",
+                    "roave/security-advisories": "dev-latest",
+                    "symfony/console": "^8.2.1",
+                    "webmozart/assert": "^2.6"
+                },
+                "time": "2026-12-11T15:35:31+00:00",
                 "default-branch": true,
                 "type": "composer-plugin",
                 "extra": {
@@ -54101,7 +54251,7 @@
                 ],
                 "description": "Custom PHPStan rules for bluenostrum architecture enforcement, with the composer phpstan command",
                 "support": {
-                    "source": "https://github.com/bluenostrum/plugin-phpstan/tree/2.6.1",
+                    "source": "https://github.com/bluenostrum/plugin-phpstan/tree/2.7.0",
                     "issues": "https://github.com/bluenostrum/plugin-phpstan/issues"
                 }
             }
@@ -54787,16 +54937,16 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:bluenostrum/plugin-phpunit.git",
-                    "reference": "3bc201d18c554e88619afa836dfddc4642c90a7b"
+                    "reference": "f34ee59274070d7c83ebe92b0057ab3a3d92d526"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/bluenostrum/plugin-phpunit/zipball/3bc201d18c554e88619afa836dfddc4642c90a7b",
-                    "reference": "3bc201d18c554e88619afa836dfddc4642c90a7b",
+                    "url": "https://api.github.com/repos/bluenostrum/plugin-phpunit/zipball/f34ee59274070d7c83ebe92b0057ab3a3d92d526",
+                    "reference": "f34ee59274070d7c83ebe92b0057ab3a3d92d526",
                     "shasum": ""
                 },
                 "require": {
-                    "bluenostrum/plugin-composer": "^1.2.0",
+                    "bluenostrum/plugin-composer": "^1.2.1",
                     "composer-plugin-api": "^2.6",
                     "ext-dom": "*",
                     "ext-libxml": "*",
@@ -54804,19 +54954,19 @@
                     "phpunit/phpunit": "^13.4.6"
                 },
                 "require-dev": {
-                    "bluenostrum/plugin-captainhook": "^2.4.0",
-                    "bluenostrum/plugin-dependency-analyser": "^2.3.0",
-                    "bluenostrum/plugin-infection": "^2.1.0",
-                    "bluenostrum/plugin-phpcs": "^2.2.0",
-                    "bluenostrum/plugin-phpstan": "^2.6.0",
-                    "bluenostrum/plugin-psalm": "^1.3.0",
-                    "bluenostrum/plugin-rector": "^2.3.1",
+                    "bluenostrum/plugin-captainhook": "^2.4.1",
+                    "bluenostrum/plugin-dependency-analyser": "^2.3.1",
+                    "bluenostrum/plugin-infection": "^2.1.1",
+                    "bluenostrum/plugin-phpcs": "^2.2.1",
+                    "bluenostrum/plugin-phpstan": "^2.6.1",
+                    "bluenostrum/plugin-psalm": "^1.3.1",
+                    "bluenostrum/plugin-rector": "^2.3.2",
                     "composer/composer": "^2.11.4",
                     "php-parallel-lint/php-parallel-lint": "^1.4",
                     "roave/security-advisories": "dev-latest",
                     "symfony/console": "^8.2.1"
                 },
-                "time": "2026-12-11T15:15:23+00:00",
+                "time": "2026-12-11T15:26:49+00:00",
                 "default-branch": true,
                 "type": "composer-plugin",
                 "extra": {
@@ -54889,7 +55039,7 @@
                 ],
                 "description": "The composer phpunit and coverage commands, running PHPUnit on the configuration every bluenostrum repository shares",
                 "support": {
-                    "source": "https://github.com/bluenostrum/plugin-phpunit/tree/1.3.1",
+                    "source": "https://github.com/bluenostrum/plugin-phpunit/tree/main",
                     "issues": "https://github.com/bluenostrum/plugin-phpunit/issues"
                 }
             }
@@ -55680,16 +55830,16 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:bluenostrum/plugin-psalm.git",
-                    "reference": "ee650e872a881e037dac4bb351edb9a2ec68de0b"
+                    "reference": "498a6cf801e0edfcf6c46159fa1a3414a5a5c6a4"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/bluenostrum/plugin-psalm/zipball/ee650e872a881e037dac4bb351edb9a2ec68de0b",
-                    "reference": "ee650e872a881e037dac4bb351edb9a2ec68de0b",
+                    "url": "https://api.github.com/repos/bluenostrum/plugin-psalm/zipball/498a6cf801e0edfcf6c46159fa1a3414a5a5c6a4",
+                    "reference": "498a6cf801e0edfcf6c46159fa1a3414a5a5c6a4",
                     "shasum": ""
                 },
                 "require": {
-                    "bluenostrum/plugin-composer": "^1.2.0",
+                    "bluenostrum/plugin-composer": "^1.2.1",
                     "composer-plugin-api": "^2.6",
                     "ext-dom": "*",
                     "php": "^8.6",
@@ -55697,19 +55847,19 @@
                     "vimeo/psalm": "^7.12.0"
                 },
                 "require-dev": {
-                    "bluenostrum/plugin-captainhook": "^2.4.0",
-                    "bluenostrum/plugin-dependency-analyser": "^2.3.0",
-                    "bluenostrum/plugin-infection": "^2.1.0",
-                    "bluenostrum/plugin-phpcs": "^2.2.0",
-                    "bluenostrum/plugin-phpstan": "^2.6.0",
-                    "bluenostrum/plugin-phpunit": "^1.3.0",
-                    "bluenostrum/plugin-rector": "^2.3.1",
+                    "bluenostrum/plugin-captainhook": "^2.4.1",
+                    "bluenostrum/plugin-dependency-analyser": "^2.3.1",
+                    "bluenostrum/plugin-infection": "^2.1.1",
+                    "bluenostrum/plugin-phpcs": "^2.2.1",
+                    "bluenostrum/plugin-phpstan": "^2.6.1",
+                    "bluenostrum/plugin-phpunit": "^1.3.1",
+                    "bluenostrum/plugin-rector": "^2.3.2",
                     "composer/composer": "^2.11.4",
                     "php-parallel-lint/php-parallel-lint": "^1.4.0",
                     "roave/security-advisories": "dev-latest",
                     "symfony/console": "^8.2.1"
                 },
-                "time": "2026-12-11T15:15:21+00:00",
+                "time": "2026-12-11T15:26:52+00:00",
                 "default-branch": true,
                 "type": "composer-plugin",
                 "extra": {
@@ -55764,7 +55914,7 @@
                 ],
                 "description": "The composer psalm command, running Psalm on the configuration every bluenostrum repository shares",
                 "support": {
-                    "source": "https://github.com/bluenostrum/plugin-psalm/tree/1.3.1",
+                    "source": "https://github.com/bluenostrum/plugin-psalm/tree/main",
                     "issues": "https://github.com/bluenostrum/plugin-psalm/issues"
                 }
             }
@@ -57556,29 +57706,29 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:bluenostrum/plugin-rector.git",
-                    "reference": "4a212f6289232109cdb6cf98eb1b80abb2421e7a"
+                    "reference": "aa602046a2be677a9392d5d8d4d40530a93d0282"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/bluenostrum/plugin-rector/zipball/4a212f6289232109cdb6cf98eb1b80abb2421e7a",
-                    "reference": "4a212f6289232109cdb6cf98eb1b80abb2421e7a",
+                    "url": "https://api.github.com/repos/bluenostrum/plugin-rector/zipball/aa602046a2be677a9392d5d8d4d40530a93d0282",
+                    "reference": "aa602046a2be677a9392d5d8d4d40530a93d0282",
                     "shasum": ""
                 },
                 "require": {
-                    "bluenostrum/plugin-composer": "^1.2.0",
+                    "bluenostrum/plugin-composer": "^1.2.1",
                     "composer-plugin-api": "^2.6",
                     "php": "^8.6",
                     "phpstan/phpstan": "^2.3",
                     "rector/rector": "^2.8"
                 },
                 "require-dev": {
-                    "bluenostrum/plugin-captainhook": "^2.4.0",
-                    "bluenostrum/plugin-dependency-analyser": "^2.3.0",
-                    "bluenostrum/plugin-infection": "^2.1.0",
-                    "bluenostrum/plugin-phpcs": "^2.2.0",
-                    "bluenostrum/plugin-phpstan": "^2.6.0",
-                    "bluenostrum/plugin-phpunit": "^1.3.0",
-                    "bluenostrum/plugin-psalm": "^1.3.0",
+                    "bluenostrum/plugin-captainhook": "^2.4.1",
+                    "bluenostrum/plugin-dependency-analyser": "^2.3.1",
+                    "bluenostrum/plugin-infection": "^2.1.1",
+                    "bluenostrum/plugin-phpcs": "^2.2.1",
+                    "bluenostrum/plugin-phpstan": "^2.6.1",
+                    "bluenostrum/plugin-phpunit": "^1.3.1",
+                    "bluenostrum/plugin-psalm": "^1.3.1",
                     "composer/composer": "^2.11.4",
                     "php-parallel-lint/php-parallel-lint": "^1.4",
                     "phpunit/phpunit": "^13.5.2",
@@ -57587,7 +57737,7 @@
                     "symfony/process": "^8.2.1",
                     "webmozart/assert": "^2.6"
                 },
-                "time": "2026-12-11T15:15:23+00:00",
+                "time": "2026-12-11T15:26:56+00:00",
                 "default-branch": true,
                 "type": "composer-plugin",
                 "extra": {
@@ -57687,7 +57837,7 @@
                 ],
                 "description": "Shared Rector preset and custom Rector rules for bluenostrum repositories, with the composer rector command",
                 "support": {
-                    "source": "https://github.com/bluenostrum/plugin-rector/tree/2.3.2",
+                    "source": "https://github.com/bluenostrum/plugin-rector/tree/main",
                     "issues": "https://github.com/bluenostrum/plugin-rector/issues"
                 }
             }
