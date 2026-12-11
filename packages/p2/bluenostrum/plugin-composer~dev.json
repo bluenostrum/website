@@ -8,12 +8,12 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:bluenostrum/plugin-composer.git",
-                    "reference": "8a534d6a5c22dc9ed3883cbd94d49ea984ea869d"
+                    "reference": "34fa1fc13e58d477a286302a2c516eb3f7db566c"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/bluenostrum/plugin-composer/zipball/8a534d6a5c22dc9ed3883cbd94d49ea984ea869d",
-                    "reference": "8a534d6a5c22dc9ed3883cbd94d49ea984ea869d",
+                    "url": "https://api.github.com/repos/bluenostrum/plugin-composer/zipball/34fa1fc13e58d477a286302a2c516eb3f7db566c",
+                    "reference": "34fa1fc13e58d477a286302a2c516eb3f7db566c",
                     "shasum": ""
                 },
                 "require": {
@@ -31,7 +31,7 @@
                     "php-parallel-lint/php-parallel-lint": "^1.4",
                     "roave/security-advisories": "dev-latest"
                 },
-                "time": "2026-11-23T14:55:37+00:00",
+                "time": "2026-12-11T15:15:18+00:00",
                 "default-branch": true,
                 "type": "library",
                 "extra": {
@@ -64,7 +64,7 @@
                 ],
                 "description": "What every bluenostrum tool plugin shares: the project's composer.json and installed packages, the settings problems, and the paths every tool leaves alone",
                 "support": {
-                    "source": "https://github.com/bluenostrum/plugin-composer/tree/main",
+                    "source": "https://github.com/bluenostrum/plugin-composer/tree/1.2.1",
                     "issues": "https://github.com/bluenostrum/plugin-composer/issues"
                 }
             }

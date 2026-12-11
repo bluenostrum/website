@@ -8,12 +8,12 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:bluenostrum/framework.git",
-                    "reference": "95d0e55ad246ed7da76d0a7d177aee371903f753"
+                    "reference": "a54dea06a3097ed56dcba883887b6473712c8b93"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/bluenostrum/framework/zipball/95d0e55ad246ed7da76d0a7d177aee371903f753",
-                    "reference": "95d0e55ad246ed7da76d0a7d177aee371903f753",
+                    "url": "https://api.github.com/repos/bluenostrum/framework/zipball/a54dea06a3097ed56dcba883887b6473712c8b93",
+                    "reference": "a54dea06a3097ed56dcba883887b6473712c8b93",
                     "shasum": ""
                 },
                 "require": {
@@ -86,7 +86,7 @@
                     "bluenostrum/plugin-phpstan": "Required to load extension.neon (the framework's PHPStan rules extend it); private repository, served by the https://bluenostrum.com/packages Composer registry",
                     "phpstan/phpstan": "Required to use the PHPStan rules in extension.neon"
                 },
-                "time": "2026-12-04T17:02:40+00:00",
+                "time": "2026-12-04T17:32:26+00:00",
                 "default-branch": true,
                 "bin": [
                     "bin/bluenostrum"
@@ -497,7 +497,7 @@
                 ],
                 "description": "PHP 8.6+ infrastructure library providing foundational components for CQRS and domain-driven design",
                 "support": {
-                    "source": "https://github.com/bluenostrum/framework/tree/0.98.0",
+                    "source": "https://github.com/bluenostrum/framework/tree/main",
                     "issues": "https://github.com/bluenostrum/framework/issues"
                 }
             }

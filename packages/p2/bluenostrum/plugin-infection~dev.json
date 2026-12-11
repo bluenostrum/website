@@ -8,12 +8,12 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:bluenostrum/plugin-infection.git",
-                    "reference": "767dd51b899892bf5683badde31001d2be3a1ce1"
+                    "reference": "3fcb338f6330332134809e8345102f80aba71b26"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/bluenostrum/plugin-infection/zipball/767dd51b899892bf5683badde31001d2be3a1ce1",
-                    "reference": "767dd51b899892bf5683badde31001d2be3a1ce1",
+                    "url": "https://api.github.com/repos/bluenostrum/plugin-infection/zipball/3fcb338f6330332134809e8345102f80aba71b26",
+                    "reference": "3fcb338f6330332134809e8345102f80aba71b26",
                     "shasum": ""
                 },
                 "require": {
@@ -30,13 +30,13 @@
                     "bluenostrum/plugin-phpunit": "^1.3.0",
                     "bluenostrum/plugin-psalm": "^1.3.0",
                     "bluenostrum/plugin-rector": "^2.3.1",
-                    "composer/composer": "^2.11.2",
+                    "composer/composer": "^2.11.4",
                     "php-parallel-lint/php-parallel-lint": "^1.4",
                     "roave/security-advisories": "dev-latest",
-                    "symfony/console": "^8.1.11",
-                    "symfony/process": "^8.1.10"
+                    "symfony/console": "^8.2.1",
+                    "symfony/process": "^8.2.1"
                 },
-                "time": "2026-11-23T14:55:38+00:00",
+                "time": "2026-12-11T15:15:24+00:00",
                 "default-branch": true,
                 "type": "composer-plugin",
                 "extra": {
@@ -140,7 +140,7 @@
                 ],
                 "description": "The bluenostrum Infection standard, shipped as the configuration every repository runs Infection with, and the composer infection command",
                 "support": {
-                    "source": "https://github.com/bluenostrum/plugin-infection/tree/main",
+                    "source": "https://github.com/bluenostrum/plugin-infection/tree/2.1.1",
                     "issues": "https://github.com/bluenostrum/plugin-infection/issues"
                 }
             }

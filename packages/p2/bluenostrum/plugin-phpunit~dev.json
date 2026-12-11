@@ -8,12 +8,12 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:bluenostrum/plugin-phpunit.git",
-                    "reference": "743a1d42ca19b2df47fb5d00edfa8cdbc73d4d35"
+                    "reference": "3bc201d18c554e88619afa836dfddc4642c90a7b"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/bluenostrum/plugin-phpunit/zipball/743a1d42ca19b2df47fb5d00edfa8cdbc73d4d35",
-                    "reference": "743a1d42ca19b2df47fb5d00edfa8cdbc73d4d35",
+                    "url": "https://api.github.com/repos/bluenostrum/plugin-phpunit/zipball/3bc201d18c554e88619afa836dfddc4642c90a7b",
+                    "reference": "3bc201d18c554e88619afa836dfddc4642c90a7b",
                     "shasum": ""
                 },
                 "require": {
@@ -32,12 +32,12 @@
                     "bluenostrum/plugin-phpstan": "^2.6.0",
                     "bluenostrum/plugin-psalm": "^1.3.0",
                     "bluenostrum/plugin-rector": "^2.3.1",
-                    "composer/composer": "^2.11.2",
+                    "composer/composer": "^2.11.4",
                     "php-parallel-lint/php-parallel-lint": "^1.4",
                     "roave/security-advisories": "dev-latest",
-                    "symfony/console": "^8.1.11"
+                    "symfony/console": "^8.2.1"
                 },
-                "time": "2026-11-23T14:55:49+00:00",
+                "time": "2026-12-11T15:15:23+00:00",
                 "default-branch": true,
                 "type": "composer-plugin",
                 "extra": {
@@ -110,7 +110,7 @@
                 ],
                 "description": "The composer phpunit and coverage commands, running PHPUnit on the configuration every bluenostrum repository shares",
                 "support": {
-                    "source": "https://github.com/bluenostrum/plugin-phpunit/tree/main",
+                    "source": "https://github.com/bluenostrum/plugin-phpunit/tree/1.3.1",
                     "issues": "https://github.com/bluenostrum/plugin-phpunit/issues"
                 }
             }
