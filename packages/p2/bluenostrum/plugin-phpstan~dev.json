@@ -8,12 +8,12 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:bluenostrum/plugin-phpstan.git",
-                    "reference": "5d036d2edfd716b93d7d8598ee73b4bdd9310103"
+                    "reference": "a31cd98532e7e2af412751315f1069ae4e1ddbab"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/bluenostrum/plugin-phpstan/zipball/5d036d2edfd716b93d7d8598ee73b4bdd9310103",
-                    "reference": "5d036d2edfd716b93d7d8598ee73b4bdd9310103",
+                    "url": "https://api.github.com/repos/bluenostrum/plugin-phpstan/zipball/a31cd98532e7e2af412751315f1069ae4e1ddbab",
+                    "reference": "a31cd98532e7e2af412751315f1069ae4e1ddbab",
                     "shasum": ""
                 },
                 "require": {
@@ -48,7 +48,7 @@
                     "symfony/console": "^8.2.1",
                     "webmozart/assert": "^2.6"
                 },
-                "time": "2026-12-11T15:35:31+00:00",
+                "time": "2026-12-15T10:55:41+00:00",
                 "default-branch": true,
                 "type": "composer-plugin",
                 "extra": {
@@ -148,7 +148,7 @@
                 ],
                 "description": "Custom PHPStan rules for bluenostrum architecture enforcement, with the composer phpstan command",
                 "support": {
-                    "source": "https://github.com/bluenostrum/plugin-phpstan/tree/2.7.0",
+                    "source": "https://github.com/bluenostrum/plugin-phpstan/tree/2.8.0",
                     "issues": "https://github.com/bluenostrum/plugin-phpstan/issues"
                 }
             }
