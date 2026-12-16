@@ -8,12 +8,12 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:bluenostrum/plugin-phpcs.git",
-                    "reference": "37751f6fe6688bc63daf6a997206af3d00e484d2"
+                    "reference": "f2ac932a000c7a55fea056ae15789f1870578710"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/bluenostrum/plugin-phpcs/zipball/37751f6fe6688bc63daf6a997206af3d00e484d2",
-                    "reference": "37751f6fe6688bc63daf6a997206af3d00e484d2",
+                    "url": "https://api.github.com/repos/bluenostrum/plugin-phpcs/zipball/f2ac932a000c7a55fea056ae15789f1870578710",
+                    "reference": "f2ac932a000c7a55fea056ae15789f1870578710",
                     "shasum": ""
                 },
                 "require": {
@@ -39,7 +39,7 @@
                     "symfony/console": "^8.2.1",
                     "webmozart/assert": "^2.6"
                 },
-                "time": "2026-12-11T15:26:38+00:00",
+                "time": "2026-12-16T11:53:24+00:00",
                 "default-branch": true,
                 "type": "composer-plugin",
                 "extra": {

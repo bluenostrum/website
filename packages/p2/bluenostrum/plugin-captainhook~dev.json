@@ -8,12 +8,12 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:bluenostrum/plugin-captainhook.git",
-                    "reference": "396719a7bb77c38e44f434b2c0687b44e40cb189"
+                    "reference": "8d5ec7792cebd9006b443415bed38874a1144064"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/bluenostrum/plugin-captainhook/zipball/396719a7bb77c38e44f434b2c0687b44e40cb189",
-                    "reference": "396719a7bb77c38e44f434b2c0687b44e40cb189",
+                    "url": "https://api.github.com/repos/bluenostrum/plugin-captainhook/zipball/8d5ec7792cebd9006b443415bed38874a1144064",
+                    "reference": "8d5ec7792cebd9006b443415bed38874a1144064",
                     "shasum": ""
                 },
                 "require": {
@@ -43,7 +43,7 @@
                 "suggest": {
                     "ext-pcntl": "Lets verify stop its commands, and what they started, on Ctrl-C"
                 },
-                "time": "2026-12-11T15:26:22+00:00",
+                "time": "2026-12-16T11:52:55+00:00",
                 "default-branch": true,
                 "type": "composer-plugin",
                 "extra": {

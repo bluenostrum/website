@@ -8,12 +8,12 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:bluenostrum/plugin-infection.git",
-                    "reference": "104f6157ffe761e0a2e977278542b17f33ea8db0"
+                    "reference": "629d437ec6a6b2daeeceb9cfbef48edb6c12c28a"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/bluenostrum/plugin-infection/zipball/104f6157ffe761e0a2e977278542b17f33ea8db0",
-                    "reference": "104f6157ffe761e0a2e977278542b17f33ea8db0",
+                    "url": "https://api.github.com/repos/bluenostrum/plugin-infection/zipball/629d437ec6a6b2daeeceb9cfbef48edb6c12c28a",
+                    "reference": "629d437ec6a6b2daeeceb9cfbef48edb6c12c28a",
                     "shasum": ""
                 },
                 "require": {
@@ -36,7 +36,7 @@
                     "symfony/console": "^8.2.1",
                     "symfony/process": "^8.2.1"
                 },
-                "time": "2026-12-11T15:26:35+00:00",
+                "time": "2026-12-16T11:53:18+00:00",
                 "default-branch": true,
                 "type": "composer-plugin",
                 "extra": {

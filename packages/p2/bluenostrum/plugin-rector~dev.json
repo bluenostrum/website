@@ -8,12 +8,12 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:bluenostrum/plugin-rector.git",
-                    "reference": "aa602046a2be677a9392d5d8d4d40530a93d0282"
+                    "reference": "275087185b87db0a74d4e3cae5afd325b5599a0d"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/bluenostrum/plugin-rector/zipball/aa602046a2be677a9392d5d8d4d40530a93d0282",
-                    "reference": "aa602046a2be677a9392d5d8d4d40530a93d0282",
+                    "url": "https://api.github.com/repos/bluenostrum/plugin-rector/zipball/275087185b87db0a74d4e3cae5afd325b5599a0d",
+                    "reference": "275087185b87db0a74d4e3cae5afd325b5599a0d",
                     "shasum": ""
                 },
                 "require": {
@@ -39,7 +39,7 @@
                     "symfony/process": "^8.2.1",
                     "webmozart/assert": "^2.6"
                 },
-                "time": "2026-12-11T15:26:56+00:00",
+                "time": "2026-12-16T11:53:43+00:00",
                 "default-branch": true,
                 "type": "composer-plugin",
                 "extra": {

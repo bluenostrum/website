@@ -8,12 +8,12 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:bluenostrum/plugin-phpunit.git",
-                    "reference": "f34ee59274070d7c83ebe92b0057ab3a3d92d526"
+                    "reference": "fb93802b375a61cc53d070340b709a6c6baefd4a"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/bluenostrum/plugin-phpunit/zipball/f34ee59274070d7c83ebe92b0057ab3a3d92d526",
-                    "reference": "f34ee59274070d7c83ebe92b0057ab3a3d92d526",
+                    "url": "https://api.github.com/repos/bluenostrum/plugin-phpunit/zipball/fb93802b375a61cc53d070340b709a6c6baefd4a",
+                    "reference": "fb93802b375a61cc53d070340b709a6c6baefd4a",
                     "shasum": ""
                 },
                 "require": {
@@ -37,7 +37,7 @@
                     "roave/security-advisories": "dev-latest",
                     "symfony/console": "^8.2.1"
                 },
-                "time": "2026-12-11T15:26:49+00:00",
+                "time": "2026-12-16T11:53:30+00:00",
                 "default-branch": true,
                 "type": "composer-plugin",
                 "extra": {

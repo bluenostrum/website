@@ -8,12 +8,12 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:bluenostrum/plugin-dependency-analyser.git",
-                    "reference": "5fa602804e5812969b8109f8fb90bd88a63e01be"
+                    "reference": "ab503b52a99c63ee11382bae05b220a7668bcde5"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/bluenostrum/plugin-dependency-analyser/zipball/5fa602804e5812969b8109f8fb90bd88a63e01be",
-                    "reference": "5fa602804e5812969b8109f8fb90bd88a63e01be",
+                    "url": "https://api.github.com/repos/bluenostrum/plugin-dependency-analyser/zipball/ab503b52a99c63ee11382bae05b220a7668bcde5",
+                    "reference": "ab503b52a99c63ee11382bae05b220a7668bcde5",
                     "shasum": ""
                 },
                 "require": {
@@ -36,7 +36,7 @@
                     "symfony/console": "^8.2.1",
                     "symfony/process": "^8.2.1"
                 },
-                "time": "2026-12-11T15:26:32+00:00",
+                "time": "2026-12-16T11:53:13+00:00",
                 "default-branch": true,
                 "type": "composer-plugin",
                 "extra": {

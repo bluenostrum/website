@@ -8,12 +8,12 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:bluenostrum/plugin-psalm.git",
-                    "reference": "498a6cf801e0edfcf6c46159fa1a3414a5a5c6a4"
+                    "reference": "9d4361efa8b582e587a90fee8f318cdf6f9c0fcf"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/bluenostrum/plugin-psalm/zipball/498a6cf801e0edfcf6c46159fa1a3414a5a5c6a4",
-                    "reference": "498a6cf801e0edfcf6c46159fa1a3414a5a5c6a4",
+                    "url": "https://api.github.com/repos/bluenostrum/plugin-psalm/zipball/9d4361efa8b582e587a90fee8f318cdf6f9c0fcf",
+                    "reference": "9d4361efa8b582e587a90fee8f318cdf6f9c0fcf",
                     "shasum": ""
                 },
                 "require": {
@@ -37,7 +37,7 @@
                     "roave/security-advisories": "dev-latest",
                     "symfony/console": "^8.2.1"
                 },
-                "time": "2026-12-11T15:26:52+00:00",
+                "time": "2026-12-16T11:53:36+00:00",
                 "default-branch": true,
                 "type": "composer-plugin",
                 "extra": {
