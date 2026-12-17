@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-rector.git",
+                    "url": "https://github.com/bluenostrum/plugin-rector.git",
                     "reference": "91bdb8ca0c081cb8cb6f05efb9c123441a3a6b4f"
                 },
                 "dist": {
@@ -113,7 +113,7 @@
                 "version_normalized": "1.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-rector.git",
+                    "url": "https://github.com/bluenostrum/plugin-rector.git",
                     "reference": "8744d72e295e16bdf64d1db19ce1447610e9c66d"
                 },
                 "dist": {
@@ -221,7 +221,7 @@
                 "version_normalized": "1.2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-rector.git",
+                    "url": "https://github.com/bluenostrum/plugin-rector.git",
                     "reference": "9781bfddfcfb1a4f44f72be7b17122ddbe29ea54"
                 },
                 "dist": {
@@ -333,7 +333,7 @@
                 "version_normalized": "1.2.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-rector.git",
+                    "url": "https://github.com/bluenostrum/plugin-rector.git",
                     "reference": "c65b1d4626b8648fa05f9ccf3387dfa1dca8141a"
                 },
                 "dist": {
@@ -467,7 +467,7 @@
                 "version_normalized": "1.2.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-rector.git",
+                    "url": "https://github.com/bluenostrum/plugin-rector.git",
                     "reference": "b3c9267734155ca5805fc227a4a78be4a2ff53aa"
                 },
                 "dist": {
@@ -600,7 +600,7 @@
                 "version_normalized": "1.3.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-rector.git",
+                    "url": "https://github.com/bluenostrum/plugin-rector.git",
                     "reference": "ee4205c5ee7e58365582a8c3b574c8c9cd518f52"
                 },
                 "dist": {
@@ -736,7 +736,7 @@
                 "version_normalized": "2.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-rector.git",
+                    "url": "https://github.com/bluenostrum/plugin-rector.git",
                     "reference": "9ad0d9f57b442caf52335d3160aaf9a07a306bf3"
                 },
                 "dist": {
@@ -929,7 +929,7 @@
                 "version_normalized": "2.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-rector.git",
+                    "url": "https://github.com/bluenostrum/plugin-rector.git",
                     "reference": "2ba7bcc293b10ca12e463704b0baac0efafbfa87"
                 },
                 "dist": {
@@ -1098,7 +1098,7 @@
                 "version_normalized": "2.2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-rector.git",
+                    "url": "https://github.com/bluenostrum/plugin-rector.git",
                     "reference": "9491acdf850e87382be7bceb0c2bc840be0bea74"
                 },
                 "dist": {
@@ -1233,7 +1233,7 @@
                 "version_normalized": "2.2.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-rector.git",
+                    "url": "https://github.com/bluenostrum/plugin-rector.git",
                     "reference": "442dde4c1d6dd5aa935411c0b38c93085b5d63f0"
                 },
                 "dist": {
@@ -1368,7 +1368,7 @@
                 "version_normalized": "2.3.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-rector.git",
+                    "url": "https://github.com/bluenostrum/plugin-rector.git",
                     "reference": "7d37a52dc60293be150f0953a0d415a27efafe73"
                 },
                 "dist": {
@@ -1504,7 +1504,7 @@
                 "version_normalized": "2.3.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-rector.git",
+                    "url": "https://github.com/bluenostrum/plugin-rector.git",
                     "reference": "3a68bd9cc5f2b1a1acb63cbbf411bebe77b97893"
                 },
                 "dist": {
@@ -1645,7 +1645,7 @@
                 "version_normalized": "2.3.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-rector.git",
+                    "url": "https://github.com/bluenostrum/plugin-rector.git",
                     "reference": "4a212f6289232109cdb6cf98eb1b80abb2421e7a"
                 },
                 "dist": {

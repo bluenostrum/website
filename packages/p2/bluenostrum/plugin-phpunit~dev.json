@@ -8,12 +8,12 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:bluenostrum/plugin-phpunit.git",
-                    "reference": "fb93802b375a61cc53d070340b709a6c6baefd4a"
+                    "reference": "8854ea52c89714c8d4101d90e12da00e91dcf6a6"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/bluenostrum/plugin-phpunit/zipball/fb93802b375a61cc53d070340b709a6c6baefd4a",
-                    "reference": "fb93802b375a61cc53d070340b709a6c6baefd4a",
+                    "url": "https://api.github.com/repos/bluenostrum/plugin-phpunit/zipball/8854ea52c89714c8d4101d90e12da00e91dcf6a6",
+                    "reference": "8854ea52c89714c8d4101d90e12da00e91dcf6a6",
                     "shasum": ""
                 },
                 "require": {
@@ -37,7 +37,7 @@
                     "roave/security-advisories": "dev-latest",
                     "symfony/console": "^8.2.1"
                 },
-                "time": "2026-12-16T11:53:30+00:00",
+                "time": "2026-12-17T11:16:29+00:00",
                 "default-branch": true,
                 "type": "composer-plugin",
                 "extra": {
@@ -100,7 +100,7 @@
                     ]
                 },
                 "license": [
-                    "proprietary"
+                    "MIT"
                 ],
                 "authors": [
                     {
@@ -108,10 +108,19 @@
                         "email": "adelolmo@bluenostrum.com"
                     }
                 ],
-                "description": "The composer phpunit and coverage commands, running PHPUnit on the configuration every bluenostrum repository shares",
+                "description": "A strict PHPUnit configuration written from composer.json, and the composer phpunit and coverage commands running it",
+                "homepage": "https://github.com/bluenostrum/plugin-phpunit",
+                "keywords": [
+                    "code-coverage",
+                    "code-quality",
+                    "composer-plugin",
+                    "phpunit",
+                    "testing"
+                ],
                 "support": {
-                    "source": "https://github.com/bluenostrum/plugin-phpunit/tree/main",
-                    "issues": "https://github.com/bluenostrum/plugin-phpunit/issues"
+                    "issues": "https://github.com/bluenostrum/plugin-phpunit/issues",
+                    "source": "https://github.com/bluenostrum/plugin-phpunit",
+                    "security": "https://github.com/bluenostrum/plugin-phpunit/security/policy"
                 }
             }
         ]

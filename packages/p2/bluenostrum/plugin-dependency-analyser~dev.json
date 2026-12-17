@@ -8,12 +8,12 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:bluenostrum/plugin-dependency-analyser.git",
-                    "reference": "ab503b52a99c63ee11382bae05b220a7668bcde5"
+                    "reference": "cedd58536061180dbaca258b03823e3d252c8d8c"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/bluenostrum/plugin-dependency-analyser/zipball/ab503b52a99c63ee11382bae05b220a7668bcde5",
-                    "reference": "ab503b52a99c63ee11382bae05b220a7668bcde5",
+                    "url": "https://api.github.com/repos/bluenostrum/plugin-dependency-analyser/zipball/cedd58536061180dbaca258b03823e3d252c8d8c",
+                    "reference": "cedd58536061180dbaca258b03823e3d252c8d8c",
                     "shasum": ""
                 },
                 "require": {
@@ -36,7 +36,7 @@
                     "symfony/console": "^8.2.1",
                     "symfony/process": "^8.2.1"
                 },
-                "time": "2026-12-16T11:53:13+00:00",
+                "time": "2026-12-17T11:16:20+00:00",
                 "default-branch": true,
                 "type": "composer-plugin",
                 "extra": {
@@ -86,7 +86,7 @@
                     ]
                 },
                 "license": [
-                    "proprietary"
+                    "MIT"
                 ],
                 "authors": [
                     {
@@ -94,10 +94,20 @@
                         "email": "adelolmo@bluenostrum.com"
                     }
                 ],
-                "description": "The bluenostrum dependency analysis standard, shipped as the configuration every repository runs composer-dependency-analyser with, and the composer deps command",
+                "description": "A strict composer-dependency-analyser configuration you can use on its own, and a composer deps command running it",
+                "homepage": "https://github.com/bluenostrum/plugin-dependency-analyser",
+                "keywords": [
+                    "code-quality",
+                    "composer-dependency-analyser",
+                    "composer-plugin",
+                    "dependency-analysis",
+                    "shadow-dependencies",
+                    "static-analysis"
+                ],
                 "support": {
-                    "source": "https://github.com/bluenostrum/plugin-dependency-analyser/tree/main",
-                    "issues": "https://github.com/bluenostrum/plugin-dependency-analyser/issues"
+                    "issues": "https://github.com/bluenostrum/plugin-dependency-analyser/issues",
+                    "source": "https://github.com/bluenostrum/plugin-dependency-analyser",
+                    "security": "https://github.com/bluenostrum/plugin-dependency-analyser/security/policy"
                 }
             }
         ]

@@ -8,12 +8,12 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:bluenostrum/plugin-phpcs.git",
-                    "reference": "f2ac932a000c7a55fea056ae15789f1870578710"
+                    "reference": "fb247513a776a031923d911ea5dfb88210849015"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/bluenostrum/plugin-phpcs/zipball/f2ac932a000c7a55fea056ae15789f1870578710",
-                    "reference": "f2ac932a000c7a55fea056ae15789f1870578710",
+                    "url": "https://api.github.com/repos/bluenostrum/plugin-phpcs/zipball/fb247513a776a031923d911ea5dfb88210849015",
+                    "reference": "fb247513a776a031923d911ea5dfb88210849015",
                     "shasum": ""
                 },
                 "require": {
@@ -39,7 +39,7 @@
                     "symfony/console": "^8.2.1",
                     "webmozart/assert": "^2.6"
                 },
-                "time": "2026-12-16T11:53:24+00:00",
+                "time": "2026-12-17T11:16:26+00:00",
                 "default-branch": true,
                 "type": "composer-plugin",
                 "extra": {
@@ -130,7 +130,7 @@
                     ]
                 },
                 "license": [
-                    "proprietary"
+                    "MIT"
                 ],
                 "authors": [
                     {
@@ -138,10 +138,20 @@
                         "email": "adelolmo@bluenostrum.com"
                     }
                 ],
-                "description": "Custom PHP_CodeSniffer rules for bluenostrum architecture enforcement, with the composer phpcs command",
+                "description": "A strict PHP_CodeSniffer standard with custom sniffs you can use on its own, and a composer phpcs command running it",
+                "homepage": "https://github.com/bluenostrum/plugin-phpcs",
+                "keywords": [
+                    "code-quality",
+                    "code-style",
+                    "coding-standard",
+                    "composer-plugin",
+                    "php-codesniffer",
+                    "phpcs"
+                ],
                 "support": {
-                    "source": "https://github.com/bluenostrum/plugin-phpcs/tree/main",
-                    "issues": "https://github.com/bluenostrum/plugin-phpcs/issues"
+                    "issues": "https://github.com/bluenostrum/plugin-phpcs/issues",
+                    "source": "https://github.com/bluenostrum/plugin-phpcs",
+                    "security": "https://github.com/bluenostrum/plugin-phpcs/security/policy"
                 }
             }
         ]

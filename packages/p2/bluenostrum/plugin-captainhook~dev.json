@@ -8,12 +8,12 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:bluenostrum/plugin-captainhook.git",
-                    "reference": "8d5ec7792cebd9006b443415bed38874a1144064"
+                    "reference": "b72bc6881e9dbe16d46e242a106e8c61d8227abf"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/bluenostrum/plugin-captainhook/zipball/8d5ec7792cebd9006b443415bed38874a1144064",
-                    "reference": "8d5ec7792cebd9006b443415bed38874a1144064",
+                    "url": "https://api.github.com/repos/bluenostrum/plugin-captainhook/zipball/b72bc6881e9dbe16d46e242a106e8c61d8227abf",
+                    "reference": "b72bc6881e9dbe16d46e242a106e8c61d8227abf",
                     "shasum": ""
                 },
                 "require": {
@@ -43,7 +43,7 @@
                 "suggest": {
                     "ext-pcntl": "Lets verify stop its commands, and what they started, on Ctrl-C"
                 },
-                "time": "2026-12-16T11:52:55+00:00",
+                "time": "2026-12-17T11:32:08+00:00",
                 "default-branch": true,
                 "type": "composer-plugin",
                 "extra": {
@@ -101,7 +101,7 @@
                     }
                 },
                 "license": [
-                    "proprietary"
+                    "MIT"
                 ],
                 "authors": [
                     {
@@ -109,10 +109,20 @@
                         "email": "adelolmo@bluenostrum.com"
                     }
                 ],
-                "description": "Shared git hooks and the check, ci, pre-commit and pre-push pipelines for bluenostrum repositories, as Composer commands",
+                "description": "Git hooks and the verify, ci, pre-commit and pre-push pipelines for a PHP project, as Composer commands",
+                "homepage": "https://github.com/bluenostrum/plugin-captainhook",
+                "keywords": [
+                    "captainhook",
+                    "ci",
+                    "code-quality",
+                    "composer-plugin",
+                    "conventional-commits",
+                    "git-hooks"
+                ],
                 "support": {
-                    "source": "https://github.com/bluenostrum/plugin-captainhook/tree/main",
-                    "issues": "https://github.com/bluenostrum/plugin-captainhook/issues"
+                    "issues": "https://github.com/bluenostrum/plugin-captainhook/issues",
+                    "source": "https://github.com/bluenostrum/plugin-captainhook",
+                    "security": "https://github.com/bluenostrum/plugin-captainhook/security/policy"
                 }
             }
         ]

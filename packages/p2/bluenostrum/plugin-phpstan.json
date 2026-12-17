@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "44d4aee5a710f2b6e6ef34ec55faabb805b00f99"
                 },
                 "dist": {
@@ -113,7 +113,7 @@
                 "version_normalized": "1.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "90e888456296fb1969a2bb493198b4fbac71039e"
                 },
                 "dist": {
@@ -219,7 +219,7 @@
                 "version_normalized": "1.10.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "59d85aa3ff5b6a085cc686fdc46d6f355b84aa23"
                 },
                 "dist": {
@@ -331,7 +331,7 @@
                 "version_normalized": "1.11.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "843fdfe048840bc606183443214aae7b96c45af3"
                 },
                 "dist": {
@@ -450,7 +450,7 @@
                 "version_normalized": "1.12.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "0d18ec8ba216da312193494751b899da30acadb9"
                 },
                 "dist": {
@@ -569,7 +569,7 @@
                 "version_normalized": "1.13.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "3ef274b101a2625ed88b48c33c2a78f3e149dcb6"
                 },
                 "dist": {
@@ -688,7 +688,7 @@
                 "version_normalized": "1.14.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "0c4949dd0a70774a971b2509fb9fcedff49a4b9e"
                 },
                 "dist": {
@@ -807,7 +807,7 @@
                 "version_normalized": "1.15.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "ccb4b173ba3262aeafd960cc7225010b37c60df8"
                 },
                 "dist": {
@@ -926,7 +926,7 @@
                 "version_normalized": "1.16.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "3aef60c3aef0660cf332ea641b7db25eabe95c0a"
                 },
                 "dist": {
@@ -1045,7 +1045,7 @@
                 "version_normalized": "1.17.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "5391adf4287e24fb91d95cc74092f2984809b1aa"
                 },
                 "dist": {
@@ -1164,7 +1164,7 @@
                 "version_normalized": "1.18.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "06fd582a05bbf8509523628234aa1cee399a976a"
                 },
                 "dist": {
@@ -1283,7 +1283,7 @@
                 "version_normalized": "1.19.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "80b28158f79882160f75964d178bd6fb3b3a59f2"
                 },
                 "dist": {
@@ -1403,7 +1403,7 @@
                 "version_normalized": "1.2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "33d2bb1305049b1c55f05220017259065f06bf3e"
                 },
                 "dist": {
@@ -1509,7 +1509,7 @@
                 "version_normalized": "1.20.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "29e40ac312619ac7f2963031109fd9597e2478dd"
                 },
                 "dist": {
@@ -1629,7 +1629,7 @@
                 "version_normalized": "1.20.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "aab71af42d5ced8f7f61538532281831b987f856"
                 },
                 "dist": {
@@ -1749,7 +1749,7 @@
                 "version_normalized": "1.21.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "de94b7bf8ef104070406e8d7067efcff0533e365"
                 },
                 "dist": {
@@ -1869,7 +1869,7 @@
                 "version_normalized": "1.22.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "3afb368a71daa9339afa871b6a555284db75b5a8"
                 },
                 "dist": {
@@ -1989,7 +1989,7 @@
                 "version_normalized": "1.23.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "7e0241e6557c1ec59a4e02717b85fe5034d49b7f"
                 },
                 "dist": {
@@ -2110,7 +2110,7 @@
                 "version_normalized": "1.23.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "743bcbbd7c24079b779a3eaf9c1367b21e6c441e"
                 },
                 "dist": {
@@ -2231,7 +2231,7 @@
                 "version_normalized": "1.24.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "b6dc822e93c14f0725b35d4b0241dc893860dfe9"
                 },
                 "dist": {
@@ -2352,7 +2352,7 @@
                 "version_normalized": "1.25.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "7d91484ff32056a7ebace99d0c221e6bce318bed"
                 },
                 "dist": {
@@ -2473,7 +2473,7 @@
                 "version_normalized": "1.26.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "317493cc2a5ed918c40db4cedea9f68fc929df01"
                 },
                 "dist": {
@@ -2595,7 +2595,7 @@
                 "version_normalized": "1.26.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "05120c0eaa1bdb5236d756a5ff08c659ab7750da"
                 },
                 "dist": {
@@ -2717,7 +2717,7 @@
                 "version_normalized": "1.27.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "069426df27114d35867e3bc8caca85aa4308d5f4"
                 },
                 "dist": {
@@ -2839,7 +2839,7 @@
                 "version_normalized": "1.28.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "38ef2b32762adad22125822d5ae1f4c3d2de1eb6"
                 },
                 "dist": {
@@ -2986,7 +2986,7 @@
                 "version_normalized": "1.29.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "9a3395b0587cccd8e3192cc83586811039eb0b17"
                 },
                 "dist": {
@@ -3132,7 +3132,7 @@
                 "version_normalized": "1.3.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "f28e5888dbe4e68bb13c369d473d433ebbc6f9ef"
                 },
                 "dist": {
@@ -3238,7 +3238,7 @@
                 "version_normalized": "1.30.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "e8ae91184381078b7a8ce14ec1ba7ccc4d60ec2d"
                 },
                 "dist": {
@@ -3384,7 +3384,7 @@
                 "version_normalized": "1.31.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "b951f16bc94c0f802f8d176f549d5d87eadd5d44"
                 },
                 "dist": {
@@ -3530,7 +3530,7 @@
                 "version_normalized": "1.31.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "734173981938ac19f4e9396d78f028c4cd425e1e"
                 },
                 "dist": {
@@ -3675,7 +3675,7 @@
                 "version_normalized": "1.31.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "0e4cefe2c745b1c8be893ec1bad1e2a78bed3988"
                 },
                 "dist": {
@@ -3820,7 +3820,7 @@
                 "version_normalized": "1.32.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "720f802a7880a6eb99f49fd327df849483209d40"
                 },
                 "dist": {
@@ -3986,7 +3986,7 @@
                 "version_normalized": "1.4.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "18e31a6de334966ee2af7e0574a1b3035f1e5a03"
                 },
                 "dist": {
@@ -4092,7 +4092,7 @@
                 "version_normalized": "1.5.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "7b149e35de776cc3382a14c71b59b9c505a8bcb9"
                 },
                 "dist": {
@@ -4198,7 +4198,7 @@
                 "version_normalized": "1.5.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "ab91b8cd2b62c6a09e1feb2d46462c9a8377617e"
                 },
                 "dist": {
@@ -4304,7 +4304,7 @@
                 "version_normalized": "1.6.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "3073b58df26817a1c243e1b1ab845a3827392195"
                 },
                 "dist": {
@@ -4410,7 +4410,7 @@
                 "version_normalized": "1.6.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "32d4ba6b3bcd434279da786909452db41f862d62"
                 },
                 "dist": {
@@ -4516,7 +4516,7 @@
                 "version_normalized": "1.7.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "3a1ea6b3e1869443628963d9360a0bdaf3f1a61a"
                 },
                 "dist": {
@@ -4627,7 +4627,7 @@
                 "version_normalized": "1.8.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "39a76f2a5bc5bde09dc7ecfbbfe054de1bb6a546"
                 },
                 "dist": {
@@ -4738,7 +4738,7 @@
                 "version_normalized": "1.8.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "c1ddeb5f397e05fd87bb3298c0dcdebd875f4978"
                 },
                 "dist": {
@@ -4849,7 +4849,7 @@
                 "version_normalized": "1.8.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "e9cbb5097c73b3eac96bf0965994b1536dfdeb13"
                 },
                 "dist": {
@@ -4960,7 +4960,7 @@
                 "version_normalized": "1.9.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "77621dcb58aee9e65110e49eb1d665fc90d5e1e9"
                 },
                 "dist": {
@@ -5072,7 +5072,7 @@
                 "version_normalized": "2.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "65f085e80cf906daf9476bc63f036ef1ed86cb4b"
                 },
                 "dist": {
@@ -5304,7 +5304,7 @@
                 "version_normalized": "2.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "9ecd90b5abe0fc0e182736eed006923885ec3965"
                 },
                 "dist": {
@@ -5512,7 +5512,7 @@
                 "version_normalized": "2.2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "c2a70bca83f112cec08ba3aa6fdd59a138ac2294"
                 },
                 "dist": {
@@ -5679,7 +5679,7 @@
                 "version_normalized": "2.3.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "6f69d229ee4af4e8ebfd6ff2903dcd56f225f53e"
                 },
                 "dist": {
@@ -5833,7 +5833,7 @@
                 "version_normalized": "2.4.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "0749491e2754a67eccf17409723697779392e443"
                 },
                 "dist": {
@@ -5988,7 +5988,7 @@
                 "version_normalized": "2.4.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "9a1b65e2c52811699cfd2b9620e88d06081bc503"
                 },
                 "dist": {
@@ -6143,7 +6143,7 @@
                 "version_normalized": "2.5.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "0e5bcf89a30f46dacb5f1c7a4268219139877a00"
                 },
                 "dist": {
@@ -6293,7 +6293,7 @@
                 "version_normalized": "2.5.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "c3e63e5a6624a548d367630d64477d2540e5f00a"
                 },
                 "dist": {
@@ -6443,7 +6443,7 @@
                 "version_normalized": "2.6.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "a15b2514fd23898a2fdfc34b0298a4d6a3ea2900"
                 },
                 "dist": {
@@ -6593,7 +6593,7 @@
                 "version_normalized": "2.6.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "f006e84e3059845cb6fe6ae4a3cbb96118fc94f2"
                 },
                 "dist": {
@@ -6743,7 +6743,7 @@
                 "version_normalized": "2.7.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "5d036d2edfd716b93d7d8598ee73b4bdd9310103"
                 },
                 "dist": {
@@ -6893,7 +6893,7 @@
                 "version_normalized": "2.8.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-phpstan.git",
+                    "url": "https://github.com/bluenostrum/plugin-phpstan.git",
                     "reference": "a31cd98532e7e2af412751315f1069ae4e1ddbab"
                 },
                 "dist": {

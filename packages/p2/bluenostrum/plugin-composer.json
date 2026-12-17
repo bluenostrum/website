@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-composer.git",
+                    "url": "https://github.com/bluenostrum/plugin-composer.git",
                     "reference": "100b3cca40a08318f1819b48f5fe8b56582b92d1"
                 },
                 "dist": {
@@ -73,7 +73,7 @@
                 "version_normalized": "1.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-composer.git",
+                    "url": "https://github.com/bluenostrum/plugin-composer.git",
                     "reference": "3a551b3698dd35c315b34a615add68b8b75eccff"
                 },
                 "dist": {
@@ -139,7 +139,7 @@
                 "version_normalized": "1.2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-composer.git",
+                    "url": "https://github.com/bluenostrum/plugin-composer.git",
                     "reference": "d6ee49ac6a19072b06a70b30c4ce6888dc23b371"
                 },
                 "dist": {
@@ -205,7 +205,7 @@
                 "version_normalized": "1.2.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-composer.git",
+                    "url": "https://github.com/bluenostrum/plugin-composer.git",
                     "reference": "34fa1fc13e58d477a286302a2c516eb3f7db566c"
                 },
                 "dist": {

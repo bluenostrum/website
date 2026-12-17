@@ -7,21 +7,21 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-rector.git",
-                    "reference": "275087185b87db0a74d4e3cae5afd325b5599a0d"
+                    "url": "https://github.com/bluenostrum/plugin-rector.git",
+                    "reference": "0e2ad8a4b8ffebecc901f1b5d382254551de07c2"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/bluenostrum/plugin-rector/zipball/275087185b87db0a74d4e3cae5afd325b5599a0d",
-                    "reference": "275087185b87db0a74d4e3cae5afd325b5599a0d",
+                    "url": "https://api.github.com/repos/bluenostrum/plugin-rector/zipball/0e2ad8a4b8ffebecc901f1b5d382254551de07c2",
+                    "reference": "0e2ad8a4b8ffebecc901f1b5d382254551de07c2",
                     "shasum": ""
                 },
                 "require": {
                     "bluenostrum/plugin-composer": "^1.2.1",
                     "composer-plugin-api": "^2.6",
                     "php": "^8.6",
-                    "phpstan/phpstan": "^2.3",
-                    "rector/rector": "^2.8"
+                    "phpstan/phpstan": "^2.4",
+                    "rector/rector": "^2.9.3"
                 },
                 "require-dev": {
                     "bluenostrum/plugin-captainhook": "^2.4.1",
@@ -39,7 +39,7 @@
                     "symfony/process": "^8.2.1",
                     "webmozart/assert": "^2.6"
                 },
-                "time": "2026-12-16T11:53:43+00:00",
+                "time": "2026-12-17T12:02:33+00:00",
                 "default-branch": true,
                 "type": "composer-plugin",
                 "extra": {
@@ -129,7 +129,7 @@
                     ]
                 },
                 "license": [
-                    "proprietary"
+                    "MIT"
                 ],
                 "authors": [
                     {
@@ -137,10 +137,20 @@
                         "email": "adelolmo@bluenostrum.com"
                     }
                 ],
-                "description": "Shared Rector preset and custom Rector rules for bluenostrum repositories, with the composer rector command",
+                "description": "Custom Rector rules you can add on their own, a strict Rector preset, and a composer rector command running them",
+                "homepage": "https://github.com/bluenostrum/plugin-rector",
+                "keywords": [
+                    "automated-refactoring",
+                    "code-quality",
+                    "composer-plugin",
+                    "rector",
+                    "rector-rules",
+                    "refactoring"
+                ],
                 "support": {
-                    "source": "https://github.com/bluenostrum/plugin-rector/tree/main",
-                    "issues": "https://github.com/bluenostrum/plugin-rector/issues"
+                    "issues": "https://github.com/bluenostrum/plugin-rector/issues",
+                    "source": "https://github.com/bluenostrum/plugin-rector",
+                    "security": "https://github.com/bluenostrum/plugin-rector/security/policy"
                 }
             }
         ]
