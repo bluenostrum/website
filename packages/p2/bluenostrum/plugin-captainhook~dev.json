@@ -7,17 +7,17 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-captainhook.git",
-                    "reference": "b72bc6881e9dbe16d46e242a106e8c61d8227abf"
+                    "url": "https://github.com/bluenostrum/plugin-captainhook.git",
+                    "reference": "f94cc7a3d24f556809c1cf3d260a305c6405248c"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/bluenostrum/plugin-captainhook/zipball/b72bc6881e9dbe16d46e242a106e8c61d8227abf",
-                    "reference": "b72bc6881e9dbe16d46e242a106e8c61d8227abf",
+                    "url": "https://api.github.com/repos/bluenostrum/plugin-captainhook/zipball/f94cc7a3d24f556809c1cf3d260a305c6405248c",
+                    "reference": "f94cc7a3d24f556809c1cf3d260a305c6405248c",
                     "shasum": ""
                 },
                 "require": {
-                    "bluenostrum/plugin-composer": "^1.2.1",
+                    "bluenostrum/plugin-composer": "^2.0.0",
                     "captainhook/captainhook-phar": "^5.29.2",
                     "captainhook/plugin-composer": "^5.3.3",
                     "composer-plugin-api": "^2.6",
@@ -26,13 +26,13 @@
                     "ramsey/conventional-commits": "^1.7"
                 },
                 "require-dev": {
-                    "bluenostrum/plugin-dependency-analyser": "^2.3.1",
-                    "bluenostrum/plugin-infection": "^2.1.1",
-                    "bluenostrum/plugin-phpcs": "^2.2.1",
-                    "bluenostrum/plugin-phpstan": "^2.6.1",
-                    "bluenostrum/plugin-phpunit": "^1.3.1",
-                    "bluenostrum/plugin-psalm": "^1.3.1",
-                    "bluenostrum/plugin-rector": "^2.3.2",
+                    "bluenostrum/plugin-dependency-analyser": "^3.0.0",
+                    "bluenostrum/plugin-infection": "^3.0.0",
+                    "bluenostrum/plugin-phpcs": "^3.0.0",
+                    "bluenostrum/plugin-phpstan": "^3.0.0",
+                    "bluenostrum/plugin-phpunit": "^2.0.0",
+                    "bluenostrum/plugin-psalm": "^2.0.0",
+                    "bluenostrum/plugin-rector": "^3.0.0",
                     "composer/composer": "^2.11.4",
                     "composer/xdebug-handler": "^3.1.0",
                     "php-parallel-lint/php-parallel-lint": "^1.4",
@@ -43,7 +43,7 @@
                 "suggest": {
                     "ext-pcntl": "Lets verify stop its commands, and what they started, on Ctrl-C"
                 },
-                "time": "2026-12-17T11:32:08+00:00",
+                "time": "2026-12-17T13:46:32+00:00",
                 "default-branch": true,
                 "type": "composer-plugin",
                 "extra": {

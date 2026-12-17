@@ -7,36 +7,36 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-infection.git",
-                    "reference": "629d437ec6a6b2daeeceb9cfbef48edb6c12c28a"
+                    "url": "https://github.com/bluenostrum/plugin-infection.git",
+                    "reference": "a7ac42f2400879334f9343a39faef7784be7fb11"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/bluenostrum/plugin-infection/zipball/629d437ec6a6b2daeeceb9cfbef48edb6c12c28a",
-                    "reference": "629d437ec6a6b2daeeceb9cfbef48edb6c12c28a",
+                    "url": "https://api.github.com/repos/bluenostrum/plugin-infection/zipball/a7ac42f2400879334f9343a39faef7784be7fb11",
+                    "reference": "a7ac42f2400879334f9343a39faef7784be7fb11",
                     "shasum": ""
                 },
                 "require": {
-                    "bluenostrum/plugin-composer": "^1.2.1",
+                    "bluenostrum/plugin-composer": "^2.0.0",
+                    "bluenostrum/plugin-phpunit": "^2.0.0",
                     "composer-plugin-api": "^2.6",
                     "infection/infection": "^0.35.10",
                     "php": "^8.6"
                 },
                 "require-dev": {
-                    "bluenostrum/plugin-captainhook": "^2.4.1",
-                    "bluenostrum/plugin-dependency-analyser": "^2.3.1",
-                    "bluenostrum/plugin-phpcs": "^2.2.1",
-                    "bluenostrum/plugin-phpstan": "^2.6.1",
-                    "bluenostrum/plugin-phpunit": "^1.3.1",
-                    "bluenostrum/plugin-psalm": "^1.3.1",
-                    "bluenostrum/plugin-rector": "^2.3.2",
+                    "bluenostrum/plugin-captainhook": "^3.0.0",
+                    "bluenostrum/plugin-dependency-analyser": "^3.0.0",
+                    "bluenostrum/plugin-phpcs": "^3.0.0",
+                    "bluenostrum/plugin-phpstan": "^3.0.0",
+                    "bluenostrum/plugin-psalm": "^2.0.0",
+                    "bluenostrum/plugin-rector": "^3.0.0",
                     "composer/composer": "^2.11.4",
                     "php-parallel-lint/php-parallel-lint": "^1.4",
                     "roave/security-advisories": "dev-latest",
                     "symfony/console": "^8.2.1",
                     "symfony/process": "^8.2.1"
                 },
-                "time": "2026-12-16T11:53:18+00:00",
+                "time": "2026-12-17T13:46:44+00:00",
                 "default-branch": true,
                 "type": "composer-plugin",
                 "extra": {
@@ -60,6 +60,15 @@
                                         "infection/infection"
                                     ],
                                     "reason": "The package ships infection.json and the command that runs the executable; no PHP code here references the package's classes."
+                                },
+                                {
+                                    "errors": [
+                                        "unused-dependency"
+                                    ],
+                                    "packages": [
+                                        "bluenostrum/plugin-phpunit"
+                                    ],
+                                    "reason": "composer infection runs composer phpunit --write-configuration, the command the package provides; no PHP code here references its classes."
                                 }
                             ]
                         },
@@ -130,7 +139,7 @@
                     ]
                 },
                 "license": [
-                    "proprietary"
+                    "MIT"
                 ],
                 "authors": [
                     {
@@ -138,10 +147,19 @@
                         "email": "adelolmo@bluenostrum.com"
                     }
                 ],
-                "description": "The bluenostrum Infection standard, shipped as the configuration every repository runs Infection with, and the composer infection command",
+                "description": "A strict Infection configuration requiring a 100% mutation score, and a composer infection command running it",
+                "homepage": "https://github.com/bluenostrum/plugin-infection",
+                "keywords": [
+                    "code-quality",
+                    "composer-plugin",
+                    "infection",
+                    "mutation-testing",
+                    "testing"
+                ],
                 "support": {
-                    "source": "https://github.com/bluenostrum/plugin-infection/tree/main",
-                    "issues": "https://github.com/bluenostrum/plugin-infection/issues"
+                    "issues": "https://github.com/bluenostrum/plugin-infection/issues",
+                    "source": "https://github.com/bluenostrum/plugin-infection",
+                    "security": "https://github.com/bluenostrum/plugin-infection/security/policy"
                 }
             }
         ]

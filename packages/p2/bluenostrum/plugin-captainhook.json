@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-captainhook.git",
+                    "url": "https://github.com/bluenostrum/plugin-captainhook.git",
                     "reference": "0e989447ed7d69c44f52f80a06bb91d50749d031"
                 },
                 "dist": {
@@ -89,7 +89,7 @@
                 "version_normalized": "1.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-captainhook.git",
+                    "url": "https://github.com/bluenostrum/plugin-captainhook.git",
                     "reference": "dc8cb60722def6e67a0e6cd57fbf9c4c169c8739"
                 },
                 "dist": {
@@ -171,7 +171,7 @@
                 "version_normalized": "1.0.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-captainhook.git",
+                    "url": "https://github.com/bluenostrum/plugin-captainhook.git",
                     "reference": "fb57f8ae139e57f18f751d1ff705d40b7a39ba7b"
                 },
                 "dist": {
@@ -253,7 +253,7 @@
                 "version_normalized": "1.0.3.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-captainhook.git",
+                    "url": "https://github.com/bluenostrum/plugin-captainhook.git",
                     "reference": "0292356b72a605851589c26d1566af1d2c3f2964"
                 },
                 "dist": {
@@ -335,7 +335,7 @@
                 "version_normalized": "1.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-captainhook.git",
+                    "url": "https://github.com/bluenostrum/plugin-captainhook.git",
                     "reference": "573b39197b92d23385433fb1b85cf81a5a1cc974"
                 },
                 "dist": {
@@ -417,7 +417,7 @@
                 "version_normalized": "1.2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-captainhook.git",
+                    "url": "https://github.com/bluenostrum/plugin-captainhook.git",
                     "reference": "329896198323dc8b7e6327b716de4bade7495565"
                 },
                 "dist": {
@@ -499,7 +499,7 @@
                 "version_normalized": "1.3.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-captainhook.git",
+                    "url": "https://github.com/bluenostrum/plugin-captainhook.git",
                     "reference": "07da346328d1b132bade287cf3d30793dde19ea8"
                 },
                 "dist": {
@@ -581,7 +581,7 @@
                 "version_normalized": "1.4.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-captainhook.git",
+                    "url": "https://github.com/bluenostrum/plugin-captainhook.git",
                     "reference": "d6b26e99f0ba1828537dbdd95f0bb6b144025555"
                 },
                 "dist": {
@@ -690,7 +690,7 @@
                 "version_normalized": "1.5.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-captainhook.git",
+                    "url": "https://github.com/bluenostrum/plugin-captainhook.git",
                     "reference": "90bdfd53279ffcb10bd10e7d01c649c6178cbe53"
                 },
                 "dist": {
@@ -797,7 +797,7 @@
                 "version_normalized": "2.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-captainhook.git",
+                    "url": "https://github.com/bluenostrum/plugin-captainhook.git",
                     "reference": "f7a0559a67a03d977b515744d1fbd435f3126338"
                 },
                 "dist": {
@@ -934,7 +934,7 @@
                 "version_normalized": "2.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-captainhook.git",
+                    "url": "https://github.com/bluenostrum/plugin-captainhook.git",
                     "reference": "8f3d79add8938c079860bed6f56b3960725094b0"
                 },
                 "dist": {
@@ -1072,7 +1072,7 @@
                 "version_normalized": "2.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-captainhook.git",
+                    "url": "https://github.com/bluenostrum/plugin-captainhook.git",
                     "reference": "11fd65fb80ef7ee60d48d75f6d964f346ece325b"
                 },
                 "dist": {
@@ -1174,7 +1174,7 @@
                 "version_normalized": "2.2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-captainhook.git",
+                    "url": "https://github.com/bluenostrum/plugin-captainhook.git",
                     "reference": "3ea6aeba4de36c15e77d70ea2d820a5588f91e5f"
                 },
                 "dist": {
@@ -1276,7 +1276,7 @@
                 "version_normalized": "2.2.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-captainhook.git",
+                    "url": "https://github.com/bluenostrum/plugin-captainhook.git",
                     "reference": "2a687ec5d52964c44023e01ddc1269d7db54e8df"
                 },
                 "dist": {
@@ -1376,7 +1376,7 @@
                 "version_normalized": "2.3.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-captainhook.git",
+                    "url": "https://github.com/bluenostrum/plugin-captainhook.git",
                     "reference": "73928ca28485cf0e81ef76323476d7cb389452a8"
                 },
                 "dist": {
@@ -1489,7 +1489,7 @@
                 "version_normalized": "2.3.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-captainhook.git",
+                    "url": "https://github.com/bluenostrum/plugin-captainhook.git",
                     "reference": "bfb808319153c9c3e318e6f730be7ed536759a6a"
                 },
                 "dist": {
@@ -1602,7 +1602,7 @@
                 "version_normalized": "2.4.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-captainhook.git",
+                    "url": "https://github.com/bluenostrum/plugin-captainhook.git",
                     "reference": "de5011b53a63c2973e96f1ab49e64295a4436803"
                 },
                 "dist": {
@@ -1715,7 +1715,7 @@
                 "version_normalized": "2.4.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@github.com:bluenostrum/plugin-captainhook.git",
+                    "url": "https://github.com/bluenostrum/plugin-captainhook.git",
                     "reference": "30c04c6f7025fe173b4aefe1a52943ed9ac41124"
                 },
                 "dist": {
@@ -1820,6 +1820,129 @@
                 "support": {
                     "source": "https://github.com/bluenostrum/plugin-captainhook/tree/2.4.1",
                     "issues": "https://github.com/bluenostrum/plugin-captainhook/issues"
+                }
+            },
+            {
+                "name": "bluenostrum/plugin-captainhook",
+                "version": "3.0.0",
+                "version_normalized": "3.0.0.0",
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/bluenostrum/plugin-captainhook.git",
+                    "reference": "a307af8a5e99547d916f981b545652aba1e11f32"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/bluenostrum/plugin-captainhook/zipball/a307af8a5e99547d916f981b545652aba1e11f32",
+                    "reference": "a307af8a5e99547d916f981b545652aba1e11f32",
+                    "shasum": ""
+                },
+                "require": {
+                    "bluenostrum/plugin-composer": "^1.2.1 || ^2.0",
+                    "captainhook/captainhook-phar": "^5.29.2",
+                    "captainhook/plugin-composer": "^5.3.3",
+                    "composer-plugin-api": "^2.6",
+                    "ergebnis/composer-normalize": "^2.56.1",
+                    "php": "^8.6",
+                    "ramsey/conventional-commits": "^1.7"
+                },
+                "require-dev": {
+                    "bluenostrum/plugin-dependency-analyser": "^2.3.1",
+                    "bluenostrum/plugin-infection": "^2.1.1",
+                    "bluenostrum/plugin-phpcs": "^2.2.1",
+                    "bluenostrum/plugin-phpstan": "^2.6.1",
+                    "bluenostrum/plugin-phpunit": "^1.3.1",
+                    "bluenostrum/plugin-psalm": "^1.3.1",
+                    "bluenostrum/plugin-rector": "^2.3.2",
+                    "composer/composer": "^2.11.4",
+                    "composer/xdebug-handler": "^3.1.0",
+                    "php-parallel-lint/php-parallel-lint": "^1.4",
+                    "roave/security-advisories": "dev-latest",
+                    "symfony/console": "^8.2.1",
+                    "symfony/process": "^8.2.1"
+                },
+                "suggest": {
+                    "ext-pcntl": "Lets verify stop its commands, and what they started, on Ctrl-C"
+                },
+                "time": "2026-12-17T13:27:34+00:00",
+                "type": "composer-plugin",
+                "extra": {
+                    "bluenostrum": {
+                        "captainhook": {
+                            "watch": [
+                                "captainhook.json",
+                                "captainhook.dev.json"
+                            ]
+                        },
+                        "dependency-analyser": {
+                            "ignore": [
+                                {
+                                    "errors": [
+                                        "unused-dependency"
+                                    ],
+                                    "packages": [
+                                        "ramsey/conventional-commits"
+                                    ],
+                                    "reason": "captainhook.json names its commit-msg validator; no PHP code does."
+                                },
+                                {
+                                    "errors": [
+                                        "shadow-dependency"
+                                    ],
+                                    "extensions": [
+                                        "ext-pcntl"
+                                    ],
+                                    "reason": "Optional: verify traps signals only where function_exists('pcntl_signal'), and the tests that need it require it."
+                                }
+                            ]
+                        },
+                        "phpunit": {
+                            "source": [
+                                "bin/hook-block-self-credit"
+                            ]
+                        },
+                        "plugin": {
+                            "settings": "captainhook"
+                        }
+                    },
+                    "captainhook": {
+                        "config": "captainhook.dev.json"
+                    },
+                    "class": "Bluenostrum\\CaptainHook\\Composer\\Plugin"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "Bluenostrum\\CaptainHook\\": "src/"
+                    }
+                },
+                "autoload-dev": {
+                    "psr-4": {
+                        "Bluenostrum\\CaptainHook\\Tests\\": "tests/"
+                    }
+                },
+                "license": [
+                    "MIT"
+                ],
+                "authors": [
+                    {
+                        "name": "Antonio del Olmo",
+                        "email": "adelolmo@bluenostrum.com"
+                    }
+                ],
+                "description": "Git hooks and the verify, ci, pre-commit and pre-push pipelines for a PHP project, as Composer commands",
+                "homepage": "https://github.com/bluenostrum/plugin-captainhook",
+                "keywords": [
+                    "captainhook",
+                    "ci",
+                    "code-quality",
+                    "composer-plugin",
+                    "conventional-commits",
+                    "git-hooks"
+                ],
+                "support": {
+                    "issues": "https://github.com/bluenostrum/plugin-captainhook/issues",
+                    "source": "https://github.com/bluenostrum/plugin-captainhook",
+                    "security": "https://github.com/bluenostrum/plugin-captainhook/security/policy"
                 }
             }
         ]

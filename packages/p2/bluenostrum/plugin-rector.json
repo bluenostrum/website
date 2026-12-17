@@ -1779,6 +1779,157 @@
                     "source": "https://github.com/bluenostrum/plugin-rector/tree/2.3.2",
                     "issues": "https://github.com/bluenostrum/plugin-rector/issues"
                 }
+            },
+            {
+                "name": "bluenostrum/plugin-rector",
+                "version": "3.0.0",
+                "version_normalized": "3.0.0.0",
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/bluenostrum/plugin-rector.git",
+                    "reference": "26a29888d5aa4ed288c1f6c72a641f2ef71b7653"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/bluenostrum/plugin-rector/zipball/26a29888d5aa4ed288c1f6c72a641f2ef71b7653",
+                    "reference": "26a29888d5aa4ed288c1f6c72a641f2ef71b7653",
+                    "shasum": ""
+                },
+                "require": {
+                    "bluenostrum/plugin-composer": "^1.2.1 || ^2.0",
+                    "composer-plugin-api": "^2.6",
+                    "php": "^8.6",
+                    "phpstan/phpstan": "^2.4",
+                    "rector/rector": "^2.9.3"
+                },
+                "require-dev": {
+                    "bluenostrum/plugin-captainhook": "^2.4.1",
+                    "bluenostrum/plugin-dependency-analyser": "^2.3.1",
+                    "bluenostrum/plugin-infection": "^2.1.1",
+                    "bluenostrum/plugin-phpcs": "^2.2.1",
+                    "bluenostrum/plugin-phpstan": "^3.0",
+                    "bluenostrum/plugin-phpunit": "^1.3.1",
+                    "bluenostrum/plugin-psalm": "^1.3.1",
+                    "composer/composer": "^2.11.4",
+                    "php-parallel-lint/php-parallel-lint": "^1.4",
+                    "phpunit/phpunit": "^13.5.2",
+                    "roave/security-advisories": "dev-latest",
+                    "symfony/console": "^8.2.1",
+                    "symfony/process": "^8.2.1",
+                    "webmozart/assert": "^2.6"
+                },
+                "time": "2026-12-17T13:38:06+00:00",
+                "type": "composer-plugin",
+                "extra": {
+                    "bluenostrum": {
+                        "captainhook": {
+                            "verify": [
+                                "composer rector"
+                            ]
+                        },
+                        "dependency-analyser": {
+                            "ignore": [
+                                {
+                                    "errors": [
+                                        "shadow-dependency"
+                                    ],
+                                    "packages": [
+                                        "nikic/php-parser"
+                                    ],
+                                    "reason": "The rules run inside Rector, whose package bundles the parser in its own vendor/; requiring it would install a second copy."
+                                },
+                                {
+                                    "errors": [
+                                        "dev-dependency-in-prod"
+                                    ],
+                                    "packages": [
+                                        "phpunit/phpunit",
+                                        "webmozart/assert"
+                                    ],
+                                    "reason": "The PHPUnit and Webmozart rules match those classes in the refactored code and name them only through ::class, which never autoloads them."
+                                }
+                            ]
+                        },
+                        "exclude": [
+                            {
+                                "paths": [
+                                    "tests/Rule/*/Fixture"
+                                ],
+                                "reason": "Rector rule fixtures hold input and expected output; AbstractRectorTestCase writes each input as a .php file beside it while a test runs, and timed-out Infection mutants can leave one behind."
+                            }
+                        ],
+                        "phpstan": {
+                            "includes": [
+                                "extension.neon"
+                            ]
+                        },
+                        "phpunit": {
+                            "ini": {
+                                "zend.assertions": "0"
+                            }
+                        },
+                        "plugin": {
+                            "settings": "rector",
+                            "verify": [
+                                "rector"
+                            ]
+                        },
+                        "psalm": {
+                            "stubs": [
+                                "resources/stubs/rector.php"
+                            ]
+                        }
+                    },
+                    "captainhook": {
+                        "config": "vendor/bluenostrum/plugin-captainhook/captainhook.json",
+                        "force-install": true
+                    },
+                    "class": "Bluenostrum\\Rector\\Composer\\Plugin"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "Bluenostrum\\Rector\\": "src/"
+                    }
+                },
+                "autoload-dev": {
+                    "psr-4": {
+                        "Bluenostrum\\Rector\\Tests\\": "tests/"
+                    }
+                },
+                "scripts": {
+                    "rector": [
+                        "@putenv XDEBUG_MODE=off",
+                        "rector process --dry-run --config config/rector.php"
+                    ],
+                    "rector-fix": [
+                        "@putenv XDEBUG_MODE=off",
+                        "rector process --config config/rector.php"
+                    ]
+                },
+                "license": [
+                    "MIT"
+                ],
+                "authors": [
+                    {
+                        "name": "Antonio del Olmo",
+                        "email": "adelolmo@bluenostrum.com"
+                    }
+                ],
+                "description": "Custom Rector rules you can add on their own, a strict Rector preset, and a composer rector command running them",
+                "homepage": "https://github.com/bluenostrum/plugin-rector",
+                "keywords": [
+                    "automated-refactoring",
+                    "code-quality",
+                    "composer-plugin",
+                    "rector",
+                    "rector-rules",
+                    "refactoring"
+                ],
+                "support": {
+                    "issues": "https://github.com/bluenostrum/plugin-rector/issues",
+                    "source": "https://github.com/bluenostrum/plugin-rector",
+                    "security": "https://github.com/bluenostrum/plugin-rector/security/policy"
+                }
             }
         ]
     }
